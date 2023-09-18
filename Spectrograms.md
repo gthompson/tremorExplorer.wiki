@@ -1,6 +1,3 @@
-# icewebPy
-Python re-implementation of AVO IceWeb application including spectrogram browser. Some minimal examples follow.
-
 ## Creating an icewebSpectrogram object
 
 Assuming you have this repository at /path/to/repo and an ObsPy Stream object (st), and that it is in units of m/s.
